@@ -1,0 +1,39 @@
+@'
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Confidential assignment materials
+data/
+evidence/
+models/
+predictions.csv
+sample_request.json
+memo-to-ritu.md
+submission-form.md
+recording_script.md
+
+# Data files
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.pdf
+*.zip
+
+# Logs and databases
+*.log
+*.db
+*.sqlite3
+'@ | Set-Content -Encoding utf8 .gitignore
