@@ -1,0 +1,17 @@
+{
+  "order_id": "DEMO-ORDER-001",
+  "order_placed_at": "2026-12-05 12:00",
+  "customer_id": "DEMO-CUSTOMER-001",
+  "sku": "KH-AF-01",
+  "sales_channel": "app",
+  "payment_mode": "cod",
+  "discount_pct": 18,
+  "qty": 1,
+  "order_value_inr": 4263.18,
+  "promised_delivery_days": 7,
+  "delivery_pincode": "440001",
+  "is_gift": "N",
+  "customer_prior_orders": 2,
+  "customer_prior_returns": 1,
+  "delivery_note": "Call before delivery"
+}

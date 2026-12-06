@@ -1,0 +1,63 @@
+{
+  "raw_train_rows": 11155,
+  "train_unique_order_ids": 10504,
+  "duplicate_rows_removed": 651,
+  "train_target_counts_after_dedup": {
+    "0": 9304,
+    "1": 1200
+  },
+  "train_return_rate_after_dedup": 0.11424219345011424,
+  "test_rows": 2096,
+  "duplicate_train_labels_conflict": false,
+  "customer_lookup_unmatched_train": 0,
+  "product_lookup_unmatched_train": 0,
+  "service_event_values_train": {
+    "NONE": 6536,
+    "DEMO_DONE": 1417,
+    "INSTALL_DONE": 1354,
+    "REVERSE_PICKUP": 750,
+    "TECH_VISIT": 447
+  },
+  "service_event_values_test": {
+    "NONE": 1553,
+    "INSTALL_BOOKED": 543
+  },
+  "service_event_return_rate_train": {
+    "DEMO_DONE": {
+      "orders": 1417,
+      "returns": 0,
+      "return_rate": 0.0
+    },
+    "INSTALL_DONE": {
+      "orders": 1354,
+      "returns": 0,
+      "return_rate": 0.0
+    },
+    "NONE": {
+      "orders": 6536,
+      "returns": 278,
+      "return_rate": 0.04253365973072215
+    },
+    "REVERSE_PICKUP": {
+      "orders": 750,
+      "returns": 750,
+      "return_rate": 1.0
+    },
+    "TECH_VISIT": {
+      "orders": 447,
+      "returns": 172,
+      "return_rate": 0.38478747203579416
+    }
+  },
+  "pickup_non_null_train": 1231,
+  "pickup_non_null_return_rate_train": 0.9179528838342811,
+  "pickup_non_null_test": 0,
+  "excluded_post_order_fields": [
+    "last_service_event_type",
+    "pickup_scheduled_at"
+  ],
+  "october_2025_value_correction": "Divide order_value_inr by 100 for 2025-10 orders; all values in that month matched 100x list-price-after-discount expectation.",
+  "data_handling": "Keep customer/operational source data private. Use an access-controlled private repository if committing the required predictions file.",
+  "model_v2": "LogisticRegression(C=0.08)",
+  "training_return_rate_after_deduplication": 0.11424219345011424
+}

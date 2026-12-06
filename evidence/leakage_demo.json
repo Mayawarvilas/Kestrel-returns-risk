@@ -1,0 +1,26 @@
+{
+  "warning": "INVALID FOR PRE-DISPATCH USE \u2014 POST-RETURN WORKFLOW LEAKAGE",
+  "historical_validation_window": "2026-04-01 through 2026-06-30",
+  "rule": "predict returned=1 if last_service_event_type == REVERSE_PICKUP; otherwise 0",
+  "validation_rows": 2126,
+  "actual_returns": 245,
+  "confusion_matrix": [
+    [
+      1881,
+      0
+    ],
+    [
+      95,
+      150
+    ]
+  ],
+  "accuracy": 0.9553151458137347,
+  "precision": 1.0,
+  "recall": 0.6122448979591837,
+  "test_last_service_event_type_counts": {
+    "NONE": 1553,
+    "INSTALL_BOOKED": 543
+  },
+  "test_pickup_scheduled_at_non_null": 0,
+  "test_recommendation_from_rule": "would predict no returns for every test row, because no REVERSE_PICKUP values exist; actual test accuracy is unknown and cannot be inferred"
+}

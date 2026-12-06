@@ -1,0 +1,20 @@
+segment,value,orders,returned,return_rate
+shield_member,N,8177,767,0.093800
+shield_member,Y,2327,433,0.186076
+payment_mode,cod,3152,593,0.188135
+payment_mode,emi,1278,116,0.090767
+payment_mode,prepaid_card,2153,190,0.088249
+payment_mode,prepaid_upi,3921,301,0.076766
+sales_channel,app,3582,385,0.107482
+sales_channel,marketplace,2869,389,0.135587
+sales_channel,partner_outlet,1287,117,0.090909
+sales_channel,web,2766,309,0.111714
+family,Air Fryer,1516,182,0.120053
+family,Ceiling Fan,1531,102,0.066623
+family,Induction Cooktop,1476,122,0.082656
+family,Mixer Grinder,1451,98,0.067540
+family,Robot Vacuum,1554,303,0.194981
+family,Room Heater,1525,178,0.116721
+family,Water Purifier,1451,215,0.148174
+is_gift,N,9778,1080,0.110452
+is_gift,Y,726,120,0.165289

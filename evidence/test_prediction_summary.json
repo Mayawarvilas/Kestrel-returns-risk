@@ -1,0 +1,13 @@
+{
+  "model": "LogisticRegression(C=0.08)",
+  "test_orders": 2096,
+  "score_min": 0.00538633001797972,
+  "score_p25": 0.03309094607301416,
+  "score_median": 0.06552123895309317,
+  "score_p75": 0.12875022783372556,
+  "score_p90": 0.2407737318379389,
+  "score_max": 0.9822538894445613,
+  "orders_at_or_above_call_threshold": 568,
+  "share_at_or_above_call_threshold": 0.27099236641221375,
+  "test_labels_available": false
+}

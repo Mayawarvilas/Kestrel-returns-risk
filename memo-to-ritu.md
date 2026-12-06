@@ -1,0 +1,14 @@
+# To: Ritu Deshpande, Head of D2C Operations
+## Subject: Returns-risk model — results and recommended pilot
+
+**Decision.** Do not automatically hold orders based on the model. Use the score to prioritise pre-dispatch confirmation calls and manual review, with a retention-aware process for Kestrel Shield members. The model is a ranking aid, not a definitive decision about an individual order.
+
+**The number.** We compared Logistic Regression with CatBoost, LightGBM, XGBoost, Random Forest, Extra Trees and boosting alternatives using chronological validation. Logistic Regression was the strongest tested leakage-safe model. On the latest labelled holdout (1 April–30 June 2026; 2,126 orders, including 245 returns), it achieved **89.60% accuracy** at a 0.40 threshold fixed from earlier validation windows, ROC-AUC **0.788** and PR-AUC **0.415**. Predicting no returns would already give 88.48% accuracy. This is not 95%, and it should not be represented as such. At the 0.40 threshold, recall is only 21.2%, so the binary flag alone misses many returns.
+
+There is a tempting 95% result that we rejected: using `last_service_event_type == REVERSE_PICKUP` gives 95.53% historical holdout accuracy. The policy says this event is recorded after a customer has raised a return and it has been approved; it is a post-outcome signal, not information available before dispatch. The unlabelled dispatch snapshot has no reverse-pickup rows and no pickup timestamps. Using the field would create a misleading historical score and fail at the real decision point.
+
+**The rupees.** At a 0.12 confirmation-call score threshold, 595 of the 2,126 latest holdout orders would have entered the call queue; 156 were actual returns (26.2%). Applying the policy's 35% prevention estimate gives 54.6 expected prevented returns. At ₹1,150 handling cost per return, estimated avoided handling cost is **₹62,790**. The calls cost **₹26,775** at ₹45 each, leaving an estimated **₹36,015 net handling-cost benefit** for this historical cohort. This excludes refunds and wider lifetime-value effects, assumes the pilot effect transfers to this queue, and is not a causal estimate.
+
+**What to do next week.** Start a four-week controlled confirmation-call pilot for orders scoring at least 0.12. Record call attempts, successful contact, address/model correction, customer cancellation, dispatch outcome, eventual return and actual call cost. Retain a contemporaneous control group and review weekly with Finance and the Service Desk. Give Shield members a service-led, retention-aware call rather than an automatic hold. Do not introduce blanket dispatch holds until Finance quantifies cancellation/lost-margin cost; the policy reports about 12% cancellation for holds exceeding 24 hours but does not price that impact.
+
+**Bottom line:** the evidence supports a measured call pilot and better outcome tracking, not a 95%-accurate promise or a blanket hold policy.
